@@ -2,7 +2,7 @@
 
 {% include "2027/glossary-definitions.md" %}
 
-We look forward to seeing your work presented in New York City!
+We look forward to seeing your work presented in Edinburgh!
 This page describes how to prepare and submit the camera-ready version of your Extended
 Abstract.
 
