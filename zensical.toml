@@ -62,6 +62,7 @@ nav = [
       { "Camera-ready guidelines" = "2027/Extended Abstracts/Camera-ready guidelines.md" },
     ]},
     { "Contributed Talks" = "2027/Contributed Talks/Talk selection process.md" },
+    { "Generative AI policy" = "2027/Generative AI policy.md" },
   ]},
   { "2026" = [
     { "Proceedings" = [

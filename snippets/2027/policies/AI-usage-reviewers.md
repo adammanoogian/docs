@@ -1,17 +1,20 @@
-Artificial intelligence (AI) may only be used by reviewers for **assistance**
-purposes, such as organizing your written text, polishing the language of your
-review, and clarifying concepts that you want to understand better. The
-scientific content of your review must stem from your own discernment; do not
-outsource your judgment to an LLM.
+All reviews must follow the
+[CCN 2027 Generative AI Policy](../Generative%20AI%20policy.md#policy-for-reviewers).
+In short:
 
-Separately, submission content (including text and figures, substantive
-paraphrases thereof, as well as ideas, results, code) must not be entered into
-any system that does not guarantee zero data retention as part of its terms of
-service, as this constitutes a breach of confidentiality (see above). The
-default consumer interfaces of ChatGPT, Claude, and Gemini do not guarantee zero
-data retention; when in doubt, do not upload or paste.
+- Reviews must be written by you and reflect your own scientific judgment. Do not use AI
+  to generate reviews, identify strengths and weaknesses, formulate critiques, or assign
+  ratings.
+- You may use AI for limited assistance, such as checking the wording, grammar, and
+  clarity of your review, or as a research aid for understanding the paper and finding
+  and verifying publicly available references.
+- Never enter any part of a submission, or review text that reveals its content, into
+  an AI tool unless its terms guarantee that no content will be stored, used for
+  training, or shared. Models running entirely on your own hardware are fine; consumer
+  chatbots are not.
+- You must **disclose** any use of generative AI in preparing your review.
 
-Note that polishing your review's language can still expose submission content
-if you paraphrase the manuscript. Either confirm your tool meets the
-confidentiality bar above, or limit AI assistance to portions of your review
-that do not concern the submission's content.
+Reviews suspected of violating this policy may be flagged and referred to the
+Proceedings or Extended Abstracts chair. Consequences can include redoing the review,
+removal of the review, exclusion from the reviewer pool or talk selection, and desk
+rejection of your own submissions.
