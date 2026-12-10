@@ -1,4 +1,4 @@
-{% include "2027/reviewers/flag-ai-policy.md" %}
+{% include "2027/reviewers/flag-AI-policy.md" %}
 
 {% include "2027/reviewers/flag-anonymity-breach.md" %}
 
