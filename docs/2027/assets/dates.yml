@@ -23,14 +23,14 @@ proceedings_camera_ready_period_2027: "May 4 - May 26, 2027"
 
 # Extended Abstracts
 ea_submission_deadline_2027: "Apr 1, 2027"
-ea_desk_rejection_period_2027: "[UPDATE]"
-ea_review_period_2027: "[UPDATE]"
-ea_reviews_due_2027: "[UPDATE]"
-ea_emergency_review_period_2027: "[UPDATE]"
-ea_camera_ready_period_2027: "[UPDATE]"
+ea_desk_rejection_period_2027: "Apr 1 - Apr 15, 2027"
+ea_review_period_2027: "Apr 16 - May 10, 2027"
+ea_reviews_due_2027: "May 10, 2027"
+ea_emergency_review_period_2027: "To be announced"
+ea_camera_ready_period_2027: "To be announced"
 
 # Shared
 poster_acceptances_2027: "May 3, 2027"
-presenter_selection_period_2027: "[UPDATE]"
-camera_ready_deadline_2027: "[UPDATE]"
+presenter_selection_period_2027: "To be announced"
+camera_ready_deadline_2027: "To be announced"
 talk_selections_2027: "Jun 4, 2027"
